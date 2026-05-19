@@ -38,7 +38,11 @@ The app gamifies sprint work by ranking team members based on completed Jira iss
 
 Screenshots will be added here.
 
-## Notes
 
-The original project was developed in a private team repository.  
-This showcase repository is used to explain the project, my contributions, and the technical design without exposing private team code.
+## Project Access Notice
+
+The original project was developed in a private university team repository and deployed through Atlassian Forge during the academic term.
+
+After the course concluded, deployment and administration permissions were restricted, so the live production environment is no longer fully accessible.
+
+This repository serves as a public showcase of the project, including screenshots, architecture diagrams, feature explanations, and documentation of my contributions.
